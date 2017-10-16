@@ -4,9 +4,9 @@ Alberti M. - Chierzi V. - Conti M. - Degani L. - Donatoni E.
   
 ## Organization  
 **Github repo:** privata. Usiamo questa per la wiki, issues e milestones.  
-**Branching strategy:** Feature branch  
+**Branching strategy:** Feature branch.  
 **Communication:** Whatsapp per i meeting. Slack per argomenti relativi al codice.  
-**Releases:** 2. Prima programmata per _13 Dicembre_. Seconda per _20 Maggio_.  
+**Numero releases:** 2. Prima programmata per _13 Dicembre_. Seconda per _20 Maggio_.  
   
   
 ## Stories
