@@ -1,6 +1,10 @@
 # TrentEvent - Wiki page #  
 ### Software Engineering 2 Project - UNITN ###  
 Alberti M. - Chierzi V. - Conti M. - Degani L. - Donatoni E.  
+
+## Description
+TBA  
+bla bla bla  
   
 ## Organization  
 **Github repo:** privata. Usiamo questa per la wiki, issues e milestones.  
