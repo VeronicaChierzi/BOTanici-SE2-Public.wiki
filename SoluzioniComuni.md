@@ -1,4 +1,4 @@
-# Soluzioni comuni a problemi noti (Workaround)
+# Soluzioni comuni
 
 
 
