@@ -1,7 +1,7 @@
 # User Stories
 
 
-#### Visualizzazione eventi popolari
+#### Visualizzazione eventi popolari  
 Come un utente, vorrei poter visualizzare la lista degli eventi più popolari.
 
 #### Ricerca eventi per titolo
