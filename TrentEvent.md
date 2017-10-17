@@ -3,15 +3,13 @@
 Alberti M. - Chierzi V. - Conti M. - Degani L. - Donatoni E.  
 
 ## Description
-TrentEvent è un software che fornirà in modo semplice e facilmente accessibile una lista di eventi che possano interessare agli studenti universitari.
-Il software cercherà in modo automatico sul web (su pagine/gruppi facebook, su siti internet) eventi da diverse fonti, li raggrupperà e li mostrerà agli utenti.
-L'interazione con il software avverrà tramite un'interfaccia interattiva che ricordi una chat, in modo che sia veloce e di immediato utilizzo.
-
+TrentEvent si pone l'obiettivo di fornire in modo semplice e immediato informazioni su eventi che possano interessare agli studenti universitari.
+Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine/gruppi facebook, siti internet), li raggrupperà e li mostrerà agli utenti. L'interazione con il software avverrà tramite un'interfaccia interattiva che ricordi una chat, in modo che sia rapido e di semplice utilizzo.
 
   
-## Organization  
-**Github repo:** privata. Usiamo questa per la wiki, issues e milestones.  
-**Branching strategy:** Feature branch.  
+## Organization
+**Github repo:** Questa repository pubblica sarà utilizzata solamente per wiki, issues e milestones. Il codice sorgente sarà mantenuto in una repository privata.
+**Branching strategy:** Feature branch. Ogni funzione sarà sviluppata in un proprio branch appropriato.
 **Communication:** Whatsapp per i meeting. Slack per argomenti relativi al codice.  
 **Numero releases:** 2. Prima programmata per _13 Dicembre_. Seconda per _20 Maggio_.  
 
