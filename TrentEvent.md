@@ -8,14 +8,10 @@ Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine
 
   
 ## Organizzazione
-**Github repo:** Questa repository pubblica sarà utilizzata solamente per wiki, issues e milestones. Il codice sorgente sarà mantenuto in una repository privata.
-
-**Branching strategy:** Feature branch. Ogni funzione sarà sviluppata in un proprio branch appropriato.
-
+**Github repo:** Questa repository pubblica sarà utilizzata solamente per wiki, issues e milestones. Il codice sorgente sarà mantenuto in una repository privata.  
+**Branching strategy:** Feature branch. Ogni funzione sarà sviluppata in un proprio branch appropriato.  
 **Communication:** Whatsapp per i meeting. Slack per argomenti relativi al codice.  
-
 **Numero releases:** 2. Prima programmata per _13 Dicembre_. Seconda per _20 Maggio_.  
-
 
 ## Stories
 ### Prima release:
