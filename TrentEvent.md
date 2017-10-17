@@ -11,9 +11,9 @@ L'interazione con il software avverrà tramite un'interfaccia interattiva che ri
   
 ## Organization  
 **Github repo:** privata. Usiamo questa per la wiki, issues e milestones.  
-**Branching strategy:** Feature branch.
-**Communication:** Whatsapp per i meeting. Slack per argomenti relativi al codice.
-**Numero releases:** 2. Prima programmata per _13 Dicembre_. Seconda per _20 Maggio_.
+**Branching strategy:** Feature branch.  
+**Communication:** Whatsapp per i meeting. Slack per argomenti relativi al codice.  
+**Numero releases:** 2. Prima programmata per _13 Dicembre_. Seconda per _20 Maggio_.  
 
 
 ## Stories
