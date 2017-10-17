@@ -2,7 +2,7 @@
 ## TrentEvent - Indice
 
 1. [Home](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent)
-2. Meetings
-3. Soluzioni comuni
-4. FAQ
-5. Contatti
+2. [Meetings](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Meetings)
+3. [Soluzioni comuni](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/SoluzioniComuni)
+4. [FAQ](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/FAQ)
+5. [Contatti](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Contatti)
