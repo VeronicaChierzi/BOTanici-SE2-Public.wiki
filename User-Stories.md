@@ -25,3 +25,8 @@ Come un utente, vorrei poter visualizzare la lista dei film che verranno proiett
 #### Lista cinema
 Come un utente, vorrei poter visualizzare la lista dei cinema presenti a Trento e la loro posizione.
 
+
+
+
+
+Torna alla [home](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki)
