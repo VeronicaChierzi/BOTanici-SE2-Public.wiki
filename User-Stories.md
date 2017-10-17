@@ -2,7 +2,6 @@ User Stories
 
 
 Visualizzazione eventi popolari
-
 Come un utente, vorrei poter visualizzare la lista degli eventi più popolari.
 
 
