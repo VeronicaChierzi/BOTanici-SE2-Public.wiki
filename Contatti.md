@@ -1,6 +1,6 @@
 # Contatti
 
-Progetto di Ingegneria del software 2
+Progetto di Ingegneria del software 2 - Prof. Casati
 ### Gruppo BOTanici
 Componenti:
 * Alberti M.
