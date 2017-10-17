@@ -3,8 +3,37 @@
 Alberti M. - Chierzi V. - Conti M. - Degani L. - Donatoni E.  
 
 ## Description
-TBA  
-bla bla bla  
+TrentEvent è un software che fornirà in modo semplice e facilmente accessibile una lista di eventi che possano interessare agli studenti universitari.
+TrentEvent cercherà sul web (principalmente su facebook) eventi e li mostrerà agli utenti.
+L'interazione con il software avverrà tramite un'interfaccia interattiva che ricordi una chat, in modo che sia facilmente accessibile.
+
+
+
+Visualizzazione eventi popolari
+Come un utente, vorrei poter visualizzare la lista degli eventi più popolari.
+
+Ricerca eventi per titolo
+Come un utente, vorrei poter cercare gli eventi per titoli
+
+Ricerca eventi per organizzatore
+Come un utente, vorrei poter cercare gli eventi per organizzatore
+
+Visualizzazione posizione evento
+Come un utente, vorrei poter visualizzare la posizione del luogo dell'evento su una mappa
+
+Ricerca percorso evento
+Come un utente, vorrei poter cercare la strada più breve per raggiungere il luogo in cui si svolge l'evento
+
+Lista di eventi per data
+Come un utente, vorrei poter visualizzare la lista degli eventi che si svolgono in una certa data
+
+Lista film
+Come un utente, vorrei poter visualizzare la lista dei film che verranno proiettati nei cinema di Trento.
+
+Lista cinema
+Come un utente, vorrei poter visualizzare la lista dei cinema presenti a Trento e la loro posizione.
+
+
   
 ## Organization  
 **Github repo:** privata. Usiamo questa per la wiki, issues e milestones.  
@@ -15,20 +44,20 @@ bla bla bla
   
 ## Stories
 ### Prima release:  
-* bla bla bla
+* Ricerca eventi, lista eventi, visualizzazione evento
 * bla bla bla
 * bla bla bla
 ### Seconda release:
-* bla bla bla
-* bla bla bla
+* Ricerca vocale
+* Cinema e film
 * bla bla bla
   
 ## Compiti:
-**Alberti M.:** Back-end, Controller  
-**Chierzi V.:** Project Manager, Front-end, Back-end  
-**Conti M.:** Back-end, Controller  
-**Degani L.:** Back-end, Model  
-**Donatoni E.:** Front-end, View  
+**Alberti M.:** Back-end Developer, Controller  
+**Chierzi V.:** Project Manager, Front-end Developer, Back-end Developer
+**Conti M.:** Back-end Developer, Controller  
+**Degani L.:** Back-end Developer, Model  
+**Donatoni E.:** Front-end Developer, View  
 
 ## API:
 * Google Maps
@@ -36,7 +65,7 @@ bla bla bla
 * Facebook API
 * API.AI
 * Rebrandly (URL Shortner)
-  
+* Ricerca vocale  
   
   
 To be updated...  
