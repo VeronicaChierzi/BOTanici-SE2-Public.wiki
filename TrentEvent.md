@@ -35,7 +35,7 @@ Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine
 
 ## Compiti:
 **Alberti M.:** Back-end Developer, Controller  
-**Chierzi V.:** Project Manager, Front-end Developer, Back-end Developer
+**Chierzi V.:** Project Manager, Front-end Developer, Back-end Developer  
 **Conti M.:** Back-end Developer, Controller  
 **Degani L.:** Back-end Developer, Model  
 **Donatoni E.:** Front-end Developer, View  
