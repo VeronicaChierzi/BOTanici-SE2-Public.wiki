@@ -4,7 +4,7 @@ Alberti M. - Chierzi V. - Conti M. - Degani L. - Donatoni E.
 
 ## Description
 TrentEvent è un software che fornirà in modo semplice e facilmente accessibile una lista di eventi che possano interessare agli studenti universitari.
-TrentEvent cercherà sul web (principalmente su facebook) eventi e li mostrerà agli utenti.
+Il software cercherà in modo automatico sul web (principalmente su facebook) eventi da diverse fonti/pagine facebook, li raggrupperà e li mostrerà agli utenti.
 L'interazione con il software avverrà tramite un'interfaccia interattiva che ricordi una chat, in modo che sia facilmente accessibile.
 
 
