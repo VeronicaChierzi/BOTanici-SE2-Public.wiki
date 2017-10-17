@@ -24,12 +24,14 @@ Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine
 * Ricerca avanzata (per organizzatore, per data)
 * Integrazione di API per comprendere ciò che scrive l'utente nella chat
 * Visualizzazione meteo per un determinato evento
+* API da esporre per integrazione in altri progetti
 ### Seconda release:
 * Ricerca vocale
 * Visualizzazione mappa della località dell'evento
 * Ricerca percorso migliore per raggiungere un evento
 * Lista dei cinema sul territorio
 * Lista dei film proiettati attualmente/nei prossimi giorni
+* API con grafica annessa da esporre per integrazione in altri progetti
 
 ## Compiti:
 **Alberti M.:** Back-end Developer, Controller  
