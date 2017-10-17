@@ -1,4 +1,4 @@
-Questa pagina sarà raccoglierà i resoconti e le date dei meetings
+Questa pagina raccoglierà i resoconti e le date dei meetings
 
 
 
