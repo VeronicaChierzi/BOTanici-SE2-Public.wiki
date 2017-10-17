@@ -14,7 +14,7 @@ Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine
 
 **Communication:** Per meeting e comunicazioni varie sarà utilizzato Whatsapp. Per trattare argomenti relativi al codice e dettagli implementativi sarà utilizzato Slack.  
 
-**Numero releases:** 2. La prima release è programmata per il giorno _13 Dicembre 2017_. La seconda release è programmata per il giorno _20 Maggio 2018_.  
+**Numero releases:** 2. La prima release è programmata per il giorno _13 Dicembre 2017_. La seconda release è programmata per il giorno _05 Marzo 2018_.  
 
 ## Stories
 ### Prima release:
