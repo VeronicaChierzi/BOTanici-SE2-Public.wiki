@@ -1,7 +1,7 @@
 # Welcome to the TrentEvent wiki!
 ## TrentEvent - Indice
 
-1. [Home](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent)
+1. [Intro](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent)
 2. [Meetings](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Meetings)
 3. [Soluzioni comuni](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/SoluzioniComuni)
 4. [FAQ](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/FAQ)
