@@ -22,7 +22,7 @@ Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine
 * Lista degli eventi proposti
 * Visualizzazione dettagliata di un singolo evento
 * Ricerca avanzata (per organizzatore, per data)
-* Integrazione di api per comprendere ciò che scrive l'utente nella chat
+* Integrazione di API per comprendere ciò che scrive l'utente nella chat
 * Visualizzazione meteo per un determinato evento
 ### Seconda release:
 * Ricerca vocale
