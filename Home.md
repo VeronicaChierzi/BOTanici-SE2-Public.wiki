@@ -1,5 +1,7 @@
 # Welcome to the TrentEvent wiki!
-## TrentEvent - Indice
+## TrentEvent - Indice  
+
+![Logo del progetto](https://i.imgur.com/tBIe0Cq.png)
 
 1. [Intro](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent)
 2. [Validazione idea - risultati sondaggio](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Risultati-sondaggio)
