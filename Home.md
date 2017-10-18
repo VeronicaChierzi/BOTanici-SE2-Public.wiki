@@ -8,4 +8,7 @@
 2. [Meetings](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Meetings)
 3. [Soluzioni comuni](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/SoluzioniComuni)
 4. [FAQ](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/FAQ)
-5. [Contatti](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Contatti)
+5. [Contatti](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Contatti)  
+
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/VeronicaChierzi/BOTanici-SE2-Public.svg?columns=all)](http://waffle.io/VeronicaChierzi/BOTanici-SE2-Public)
+
