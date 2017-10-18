@@ -11,7 +11,7 @@ Come utente, vorrei poter cercare gli eventi per titoli per ottenere più inform
 Come utente, vorrei poter cercare gli eventi per organizzatore perchè non voglio andare ad un evento se è organizzato da X.
 
 #### Visualizzazione posizione evento
-Come utente, vorrei poter visualizzare la posizione del luogo dell'evento su una mappa per capire meglio dove si svolgerà.
+Come utente, vorrei poter visualizzare la posizione del luogo dell'evento attraverso un link a google maps per capire meglio dove si svolgerà.
 
 #### Ricerca percorso evento
 Come utente, vorrei poter cercare la strada più breve per raggiungere il luogo in cui si svolge l'evento per sapere a che ora devo partire per arrivare in orario.
