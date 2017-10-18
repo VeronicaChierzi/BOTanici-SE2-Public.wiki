@@ -41,7 +41,7 @@ In dettaglio su *waffle:* [https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public
 * Integrazione in Telegram e FB Messenger  
 
 ## Mockups
-[Link a Google Drive.](https://drive.google.com/open?id=0B8POH5tfjtcUVlg2ejR6VnNxVGc)
+Creati con Balsamiq. [Link a Google Drive.](https://drive.google.com/open?id=0B8POH5tfjtcUVlg2ejR6VnNxVGc)
 
 ## Compiti:
 **Alberti M.:** Back-end Developer, Controller  
