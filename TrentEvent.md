@@ -5,7 +5,9 @@ Alberti M. - Chierzi V. - Conti M. - Degani L. - Donatoni E.
 ## Descrizione
 TrentEvent si pone l'obiettivo di fornire in modo semplice e immediato informazioni su eventi che possano interessare agli studenti universitari.
 Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine/gruppi facebook, siti internet), li raggrupperà e li mostrerà agli utenti. L'interazione con il software avverrà tramite un'interfaccia interattiva che ricordi una chat, in modo che sia rapido e di semplice utilizzo.  
-L'idea è di aggregare informazioni su eventi e di integrarle con altri servizi per fornire la migliore esperienza all'utente di sempre. Puntiamo sulla rapidità (informazioni giuste al momento giusto) e la semplicità (Interfaccia semplice e pulita).
+L'idea è di aggregare informazioni su eventi e di integrarle con altri servizi per fornire la migliore esperienza all'utente di sempre. Puntiamo sulla rapidità (informazioni giuste al momento giusto) e la semplicità (Interfaccia semplice e pulita).  
+
+![Mockup homepage](https://i.imgur.com/UNImuNA.png)  
 
   
 ## Organizzazione
