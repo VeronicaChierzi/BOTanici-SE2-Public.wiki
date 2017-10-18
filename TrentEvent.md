@@ -12,12 +12,12 @@ L'idea è di aggregare informazioni su eventi e di integrarle con altri servizi 
   
 ## Organizzazione
 **Github repo:** Questa repository pubblica sarà utilizzata solamente per wiki, issues e milestones. Il codice sorgente sarà mantenuto in una repository privata.  
-Url *slack:* [https://botanici.slack.com](https://botanici.slack.com)  
 
 **Branching strategy:** Feature branch. Ogni funzione sarà sviluppata in un proprio branch appropriato.  
 ![Feature branch](https://i.imgur.com/UjXQk7S.png)
 
-**Communication:** Per meeting e comunicazioni varie sarà utilizzato Whatsapp. Per trattare argomenti relativi al codice e dettagli implementativi sarà utilizzato Slack.  
+**Communication:** Per meeting e comunicazioni varie sarà utilizzato Whatsapp. Per trattare argomenti relativi al codice e dettagli implementativi sarà utilizzato Slack. Url *slack:* [https://botanici.slack.com](https://botanici.slack.com)  
+ 
 
 **Numero releases:** 2. La prima release è programmata per il giorno _13 Dicembre 2017_. La seconda release è programmata per il giorno _05 Marzo 2018_.  
 
