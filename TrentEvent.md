@@ -12,6 +12,7 @@ L'idea è di aggregare informazioni su eventi e di integrarle con altri servizi 
 **Github repo:** Questa repository pubblica sarà utilizzata solamente per wiki, issues e milestones. Il codice sorgente sarà mantenuto in una repository privata.  
 
 **Branching strategy:** Feature branch. Ogni funzione sarà sviluppata in un proprio branch appropriato.  
+![Feature branch](https://i.imgur.com/UjXQk7S.png)
 
 **Communication:** Per meeting e comunicazioni varie sarà utilizzato Whatsapp. Per trattare argomenti relativi al codice e dettagli implementativi sarà utilizzato Slack.  
 
