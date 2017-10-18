@@ -32,6 +32,7 @@ Il software cercherà in modo automatico sul web eventi da diverse fonti (pagine
 * Lista dei cinema sul territorio
 * Lista dei film proiettati attualmente/nei prossimi giorni
 * API con grafica annessa da esporre per integrazione in altri progetti
+* Integrazione in Telegram e FB Messenger  
 
 ## Compiti:
 **Alberti M.:** Back-end Developer, Controller  
