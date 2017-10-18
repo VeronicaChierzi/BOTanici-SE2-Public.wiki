@@ -10,6 +10,7 @@ L'idea è di aggregare informazioni su eventi e di integrarle con altri servizi 
   
 ## Organizzazione
 **Github repo:** Questa repository pubblica sarà utilizzata solamente per wiki, issues e milestones. Il codice sorgente sarà mantenuto in una repository privata.  
+[Url *slack:* ](botanici.slack.com)  
 
 **Branching strategy:** Feature branch. Ogni funzione sarà sviluppata in un proprio branch appropriato.  
 ![Feature branch](https://i.imgur.com/UjXQk7S.png)
