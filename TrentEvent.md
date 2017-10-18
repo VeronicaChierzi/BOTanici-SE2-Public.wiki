@@ -18,7 +18,7 @@ L'idea è di aggregare informazioni su eventi e di integrarle con altri servizi 
 **Numero releases:** 2. La prima release è programmata per il giorno _13 Dicembre 2017_. La seconda release è programmata per il giorno _05 Marzo 2018_.  
 
 ## Stories
-Su *waffle:* [https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public](https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public)  
+In dettaglio su *waffle:* [https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public](https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public)  
 ### Prima release:
 * Ricerca eventi
 * Lista degli eventi proposti
