@@ -1,5 +1,6 @@
 # User Stories
 
+[Su *waffle:* ](https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public)
 
 #### Visualizzazione eventi popolari
 Come utente, vorrei poter visualizzare la lista degli eventi più popolari per scegliere di andare al più popolare.
