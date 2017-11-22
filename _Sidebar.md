@@ -4,7 +4,7 @@
    * [Descrizione](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#descrizione)
    * [Organizzazione](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#organizzazione)
    * [Stories](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#stories)
-   * [Compiti](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#compiti)
+   * [Membri e Compiti](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#compiti)
    * [API](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#api)
 2. [Validazione idea - risultati sondaggio](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Risultati-sondaggio)
 2. [Meetings](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Meetings)
