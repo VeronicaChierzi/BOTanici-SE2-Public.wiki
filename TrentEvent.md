@@ -57,6 +57,7 @@ Creati con Balsamiq. [Link a Google Drive.](https://drive.google.com/open?id=0B8
 * API.AI
 * Rebrandly (URL Shortner)
 * Ricerca vocale  
+* DB-IP Api [maggiori dettagli](https://db-ip.com/api/doc.php)
 
 
 
