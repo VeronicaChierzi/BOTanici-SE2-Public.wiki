@@ -8,6 +8,6 @@
    * [API](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent#api)
 2. [Validazione idea - risultati sondaggio](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Risultati-sondaggio)
 2. [Meetings](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Meetings)
-3. [Soluzioni comuni](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/SoluzioniComuni)
+3. [Known issues](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Known-Issues)
 4. [FAQ](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/FAQ)
 5. [Contatti](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Contatti)  
