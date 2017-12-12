@@ -9,7 +9,7 @@ Quando c'è un bug durante lo sviluppo del codice (non si è ancora fatto merge)
 Il meeting finisce alle 12:00.  
   
 ### 12/12/2017 - Giorno prima della consegna 
-Assenti:
+Assenti:  
 Si sono tirate le somme sul progetto e discusso cosa è andato bene e cosa poteva andare meglio.
 Abbiamo preparato una presentazione e ognuno è stato messo a conoscenza sulle funzionalità base del progetto, non si è entrati nel dettaglio implementativo che sarà compito dello sviluppatore spiegare.
 
