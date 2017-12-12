@@ -3,7 +3,7 @@
 
 ![Logo del progetto](https://i.imgur.com/tBIe0Cq.png)
 
-[Link al sito](https://veronicachierzi.github.io/BOTanici-SE2-Public/index.html)
+## [Link al sito](https://veronicachierzi.github.io/BOTanici-SE2-Public/index.html)  
 
 1. [Intro](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/TrentEvent)
 2. [Validazione idea - risultati sondaggio](https://github.com/VeronicaChierzi/BOTanici-SE2-Public/wiki/Risultati-sondaggio)
