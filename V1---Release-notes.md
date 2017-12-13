@@ -6,14 +6,15 @@ Gli eventi sono catalogati a partire dal giorno ordierno per i successivi 15 gio
 Vengono memorizzati in un database e aggiornati con una frequenza di 6 ore (limite imposto dalle api gratuite). Gli eventi vengono presi da alcune pagine facebook attinenti a Trento e dal sito crushsite.it.
 
 ## Installazione
-Dalla cartella Server:
-`npm install --save weather.js node-fetch express body-parser apiai mongoose fbgraph querystring uuid cheerio request`
-'node index.js'
+Dalla cartella Server:  
+`npm install --save weather.js node-fetch express body-parser apiai mongoose fbgraph querystring uuid cheerio request`  
+Per avviare:  
+`node index.js`  
 
 
 ## Test
-Dalla cartella Server:
-`npm test`
+Dalla cartella Server:  
+`npm test`  
 
 ### Comandi disponibili
 Per chiedere un evento:
