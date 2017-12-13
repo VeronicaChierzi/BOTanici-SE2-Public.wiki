@@ -12,8 +12,11 @@ Per chiedere un evento:
 > Domani a Trento
 
 Per chiedere il meteo:
-> Meteo oggi
+> Meteo oggi  
 > Porto l'ombrello alla cena di natale?
+
+Eventi da un organizzatore:
+> Cosa organizza Asi Leonardo?
 
 ### Known issues  
 1. DialogFlow non capisce sempre nel modo corretto cosa l'utente ha chiesto.  
