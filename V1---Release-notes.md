@@ -11,7 +11,7 @@ Per chiedere un evento:
 > Eventi sabato  
 > Domani a Trento
 
-Per chiedere il meteo:  
+Per chiedere il meteo:
 > Meteo oggi
 > Porto l'ombrello alla cena di natale?
 
