@@ -8,12 +8,15 @@ Vengono memorizzati in un database e aggiornati con una frequenza di 6 ore (limi
 ### Comandi disponibili
 Per chiedere un evento:
 > Cosa fanno domani?
+> Eventi sabato  
+> Domani a Trento
 
+Per chiedere il meteo:  
+> Meteo oggi
+> Porto l'ombrello alla cena di natale?
 
 ### Known issues  
-1. DialogFlow non capisce sempre nel modo corretto cosa l'utente ha chiesto.
-
-
+1. DialogFlow non capisce sempre nel modo corretto cosa l'utente ha chiesto.  
 
 
 
