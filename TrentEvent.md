@@ -43,6 +43,9 @@ In dettaglio su *waffle:* [https://waffle.io/VeronicaChierzi/BOTanici-SE2-Public
 ## Codice Sorgente  
 Repository su github: [BOTanici-SE2](https://github.com/VeronicaChierzi/BOTanici-SE2)  
 
+## Documentazione delle api esposte  
+Link a apiary: [documentazione](https://trentevent.docs.apiary.io/)
+
 ## Mockups
 Creati con Balsamiq. [Link a Google Drive.](https://drive.google.com/open?id=0B8POH5tfjtcUVlg2ejR6VnNxVGc)  
 *Accedere con la mail dell'Univesità degli studi di Trento*
